@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  /* Primary — Ungu */
+  --color-primary: #5B3FB8;
+  --color-primary-dark: #4A3396;
+  --color-primary-hover: #432B90;
+  --color-primary-soft: #EDE9FE;
+  --color-primary-tint: #F4F1FE;
+  --color-primary-border: #D6D0F3;
+
+  /* Aksen — Hijau & Kuning */
+  --color-success: #0E9E6E;
+  --color-success-dark: #0B5A41;
+  --color-success-soft: #E6F7EE;
+  --color-match-soft: #EAF8F1;
+  --color-warning: #F5A524;
+  --color-warning-soft: #FFF9EC;
+
+  /* Netral */
+  --color-ink: #14162B;
+  --color-body: #5A5F79;
+  --color-muted: #6B7086;
+  --color-placeholder: #9BA0B5;
+  --color-border: #E7E8EE;
+  --color-input-border: #DCDEE8;
+
+  /* Permukaan & Status */
+  --color-surface: #FFFFFF;
+  --color-canvas: #F8F9FC;
+  --color-subtle: #F1F2F7;
+  --color-danger: #D0503C;
+  --color-danger-soft: #FDECEA;
+  --color-track: #E4E2F2;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background-color: var(--color-canvas);
+}
